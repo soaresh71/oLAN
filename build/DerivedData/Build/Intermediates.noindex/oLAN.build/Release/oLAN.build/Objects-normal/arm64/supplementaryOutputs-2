@@ -1,0 +1,12 @@
+{
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/APDiscovery.swift" : {
+    "abi-baseline-json" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN.abi.json",
+    "const-values" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.swiftconstvalues",
+    "dependencies" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.d",
+    "diagnostics" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.dia",
+    "objc-header" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-Swift.h",
+    "swiftdoc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN.swiftdoc",
+    "swiftmodule" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN.swiftmodule",
+    "swiftsourceinfo" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN.swiftsourceinfo"
+  }
+}

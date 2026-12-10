@@ -1,0 +1,111 @@
+{
+  "" : {
+    "const-values" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.swiftconstvalues",
+    "dependencies" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.d",
+    "diagnostics" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.dia",
+    "emit-module-dependencies" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary-emit-module.dia",
+    "pch" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/oLAN-primary.swiftdeps"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/APDiscovery.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/APDiscovery.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/APDiscovery.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/APDiscovery.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/AnalysisViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AnalysisViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AnalysisViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AnalysisViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/AppModel+Features.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AppModel+Features.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AppModel+Features.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AppModel+Features.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/AppModel.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AppModel.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AppModel.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AppModel.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/Audit.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Audit.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Audit.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Audit.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/AuditViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AuditViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AuditViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/AuditViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/DeviceViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/DeviceViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/DeviceViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/DeviceViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/Discovery.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Discovery.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Discovery.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Discovery.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/FeatureModels.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/FeatureModels.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/FeatureModels.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/FeatureModels.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/Integrations.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Integrations.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Integrations.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Integrations.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/L10n.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/L10n.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/L10n.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/L10n.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/MainViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/MainViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/MainViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/MainViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/MapViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/MapViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/MapViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/MapViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/Models.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/NetUtils.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/NetUtils.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/NetUtils.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/NetUtils.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/NetworkViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/NetworkViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/NetworkViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/NetworkViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/SNMP.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/SNMP.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/SNMP.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/SNMP.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/Services.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Services.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Services.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/Services.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/Sources/oLAN/TrafficViews.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/TrafficViews.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/TrafficViews.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/TrafficViews.o"
+  },
+  "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/oLAN.build/Release/oLAN.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/hsoares/Documents/GitHub/oLAN/build/DerivedData/Build/Intermediates.noindex/oLAN.build/Release/oLAN.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}
