@@ -1,0 +1,3 @@
+"NSLocalNetworkUsageDescription" = "O oLAN analisa a rede local para descobrir equipamentos, portas e serviços.";
+"NSLocationWhenInUseUsageDescription" = "O macOS exige acesso à Localização para revelar os nomes (SSID/BSSID) das redes Wi-Fi.";
+"NSLocationUsageDescription" = "O macOS exige acesso à Localização para revelar os nomes (SSID/BSSID) das redes Wi-Fi.";
